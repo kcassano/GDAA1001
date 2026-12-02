@@ -1,0 +1,28 @@
+Services Nouveau-Brunswick - GeoNB
+http://www.snb.ca/geonb
+
+**DESCRIPTION**
+Offre une couverture provinciale des limites administratives des régies régionales de santé (2) du Nouveau-Brunswick pour promouvoir l’utilisation d’une représentation graphique commune au Nouveau-Brunswick. 
+Les  régions sanitaires au Nouveau-Brunswick sont des regroupements de communautés délimitées par le CSNB (définies par le CSNB), qui sont des regroupements de municipalités (subdivision du recensement).    
+Attributs : Région sanitaire, Nom de la région (FR & AN), Régie régionale de santé. 
+	
+**FORMAT**
+ESRI Shape File
+
+**DÉSIGNATION DES FICHIERS**
+geonb_hr-rs.* - graphiques et attributs
+
+**RÉFÉRENCES SPATIALES**
+Système de référence: North-American Datum 1983 (CSRS)
+Projection: Stéréographique double
+EPSG: 2953
+
+**SOURCE**
+département de la santé
+
+**DATE**
+2023-01-01
+
+**LICENCE**
+Licence du gouvernement ouvert
+http://www.snb.ca/f/2000/data-F.html
